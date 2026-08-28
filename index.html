@@ -5,11 +5,12 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Odin Landing Page</title>
     <link rel="stylesheet" href="./normalize.css" />
+    <link rel="stylesheet" href="./styles.css" />
   </head>
   <body>
     <header>
       <section class="header-s1">
-        <h1 class="logo">Header Logo</h1>
+        <h1 class="logo-text">Header Logo</h1>
         <nav class="nav-bar">
           <ul>
             <li>header link one</li>
@@ -19,15 +20,19 @@
         </nav>
       </section>
       <section class="header-s2">
-        <div class="title-container">
-          <h2 class="title">This website is awesome</h2>
-          <p class="subtext">
+        <div class="hero-container">
+          <h2 class="main-text">This website is awesome</h2>
+          <p class="secondary-text">
             This website has some subtext that goes here under the main title.
             It's a smaller font and the color is lower contrast.
           </p>
           <button type="button" class="sign-up-btn">Sign up</button>
         </div>
-        <img src="./images/header-s2-image.png" alt="header-s2-image" />
+        <img
+          src="./images/header-s2-image.png"
+          alt="header-s2-image"
+          onerror="src = './images/placeholder_img.png'"
+        />
       </section>
     </header>
   </body>

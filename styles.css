@@ -1,0 +1,96 @@
+@import url("https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap");
+
+:root {
+  --primary-color: #1f2937;
+  --secondary-color: #3b82f6;
+  --background-primary-color: #ffffff;
+  --background-secondary-color: #e5e7eb;
+  --text-primary-color: #f9fafb;
+  --text-secondary-color: #e5e7eb;
+}
+
+body {
+  font-family: "Roboto", sans-serif;
+}
+
+header {
+  * {
+    outline: 1px solid black;
+  }
+
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 1.2em;
+
+  background-color: var(--primary-color);
+  color: var(--text-primary-color);
+
+  /* Set a width limit to header sections */
+  > * {
+    max-width: 950px;
+    width: 100%;
+  }
+
+  .header-s1 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    .logo {
+      padding: 0;
+      margin: 0;
+      font-size: 24px;
+    }
+
+    .nav-bar ul {
+      display: flex;
+      list-style: none;
+      gap: 0.8em;
+      color: var(--text-secondary-color);
+    }
+  }
+
+  .header-s2 {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1em;
+
+    .hero-container {
+      align-self: flex-start;
+
+      .main-text {
+        font-size: 48px;
+        font-weight: bold;
+        margin: 0;
+      }
+
+      .secondary-text {
+        font-size: 18px;
+        color: var(--text-secondary-color);
+        margin: 0;
+      }
+      button {
+        padding: 0.3em 1.5em;
+        background-color: var(--secondary-color);
+        color: var(--text-primary-color);
+        border-style: none;
+        border-radius: 0.4em;
+        font-size: 18px;
+        font-weight: bold;
+        margin: 0.5em 0 0.5em 0;
+      }
+    }
+
+    img {
+      min-width: 150px;
+      max-width: 500px;
+      min-height: 250px;
+      width: 100vw;
+      height: auto;
+      background: #6d747d;
+      object-fit: cover;
+    }
+  }
+}
