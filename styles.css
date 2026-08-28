@@ -9,6 +9,10 @@
   --text-secondary-color: #e5e7eb;
 }
 
+* {
+  box-sizing: border-box;
+}
+
 body {
   font-family: "Roboto", sans-serif;
 }
@@ -71,6 +75,7 @@ header {
         color: var(--text-secondary-color);
         margin: 0;
       }
+
       button {
         padding: 0.3em 1.5em;
         background-color: var(--secondary-color);
@@ -91,6 +96,46 @@ header {
       height: auto;
       background: #6d747d;
       object-fit: cover;
+    }
+  }
+}
+
+main {
+  * {
+    outline: 1px solid black;
+  }
+
+  .main-s1 {
+    .illustration-cards-heading {
+      text-align: center;
+    }
+
+    .illustration-cards {
+      display: flex;
+      justify-content: center;
+      gap: 2em;
+      margin: 2em 0;
+
+      .card {
+        list-style: none;
+        overflow: hidden;
+        width: 130px;
+
+        img {
+          width: 100%;
+          aspect-ratio: 1 / 1;
+          border: 3px solid var(--secondary-color);
+          border-radius: 0.8em;
+          object-fit: cover;
+        }
+
+        .card-text {
+          display: block;
+          font-size: 14px;
+          color: #4b5563;
+          text-align: center;
+        }
+      }
     }
   }
 }
