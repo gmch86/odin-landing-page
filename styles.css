@@ -20,9 +20,9 @@ body {
 }
 
 header {
-  * {
+  /* * {
     outline: 1px solid black;
-  }
+  } */
 
   display: flex;
   flex-direction: column;
@@ -105,10 +105,9 @@ header {
 }
 
 main {
-  /* Set a width limit to header sections */
-  * {
+  /* * {
     outline: 1px solid black;
-  }
+  } */
 
   .main-s1 {
     .illustration-cards-heading {
