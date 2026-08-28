@@ -5,8 +5,10 @@
   --secondary-color: #3b82f6;
   --background-primary-color: #ffffff;
   --background-secondary-color: #e5e7eb;
-  --text-primary-color: #f9fafb;
-  --text-secondary-color: #e5e7eb;
+  --text-primary-light-color: #f9fafb;
+  --text-secondary-light-color: #e5e7eb;
+  --text-primary-dark-color: #000000;
+  --text-secondary-dark-color: #1f2937;
 }
 
 * {
@@ -28,7 +30,7 @@ header {
   padding: 1.2em;
 
   background-color: var(--primary-color);
-  color: var(--text-primary-color);
+  color: var(--text-primary-light-color);
 
   /* Set a width limit to header sections */
   > * {
@@ -51,7 +53,7 @@ header {
       display: flex;
       list-style: none;
       gap: 0.8em;
-      color: var(--text-secondary-color);
+      color: var(--text-secondary-light-color);
     }
   }
 
@@ -72,14 +74,14 @@ header {
 
       .secondary-text {
         font-size: 18px;
-        color: var(--text-secondary-color);
+        color: var(--text-secondary-light-color);
         margin: 0;
       }
 
       button {
         padding: 0.3em 1.5em;
         background-color: var(--secondary-color);
-        color: var(--text-primary-color);
+        color: var(--text-primary-light-color);
         border-style: none;
         border-radius: 0.4em;
         font-size: 18px;
@@ -101,6 +103,7 @@ header {
 }
 
 main {
+  /* Set a width limit to header sections */
   * {
     outline: 1px solid black;
   }
@@ -108,18 +111,20 @@ main {
   .main-s1 {
     .illustration-cards-heading {
       text-align: center;
+      color: var(--text-primary-dark-color);
     }
 
     .illustration-cards {
       display: flex;
       justify-content: center;
-      gap: 2em;
+      flex-wrap: wrap;
+      gap: 3em;
       margin: 2em 0;
 
       .card {
         list-style: none;
         overflow: hidden;
-        width: 130px;
+        width: 140px;
 
         img {
           width: 100%;
@@ -132,9 +137,38 @@ main {
         .card-text {
           display: block;
           font-size: 14px;
-          color: #4b5563;
+          color: var(--text-secondary-dark-color);
           text-align: center;
         }
+      }
+    }
+  }
+
+  .main-s2 {
+    display: flex;
+    justify-content: center;
+    padding: 4rem;
+    margin: 4em 0;
+    background-color: var(--background-secondary-color);
+
+    div {
+      display: flex;
+      flex-direction: column;
+      max-width: 636px;
+
+      .quote {
+        margin: 0.2em;
+        font-size: 36px;
+        font-weight: 300;
+        font-style: italic;
+        color: var(--text-secondary-dark-color);
+      }
+
+      .quote-author {
+        align-self: flex-end;
+        font-size: 24px;
+        font-weight: bold;
+        color: var(--text-primary-dark-color);
       }
     }
   }
