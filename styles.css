@@ -79,6 +79,8 @@ header {
       }
 
       button {
+        min-width: max-content;
+        max-height: min-content;
         padding: 0.3em 1.5em;
         background-color: var(--secondary-color);
         color: var(--text-primary-light-color);
@@ -169,6 +171,47 @@ main {
         font-size: 24px;
         font-weight: bold;
         color: var(--text-primary-dark-color);
+      }
+    }
+  }
+
+  .main-s3 {
+    display: flex;
+    justify-content: center;
+    margin: 4em 0;
+
+    .sign-up-notice {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      background-color: var(--secondary-color);
+      padding: 2em 6em;
+      border-radius: 0.6em;
+
+      div {
+        color: var(--text-primary-light-color);
+
+        .notice-header {
+          margin: 0.2em;
+        }
+
+        .notice-desc {
+          margin: 0.2em;
+        }
+      }
+
+      button {
+        min-width: max-content;
+        max-height: min-content;
+        padding: 0.3em 1.5em;
+        margin-left: 2em;
+        background-color: var(--secondary-color);
+        color: var(--text-primary-light-color);
+        border-style: solid;
+        border-color: var(--text-primary-light-color);
+        border-radius: 0.4em;
+        font-size: 18px;
+        font-weight: bold;
       }
     }
   }
