@@ -173,3 +173,14 @@ main {
     }
   }
 }
+
+footer {
+  display: flex;
+  justify-content: center;
+  background-color: var(--primary-color);
+  padding: 0.3em;
+
+  p {
+    color: var(--text-primary-light-color);
+  }
+}
